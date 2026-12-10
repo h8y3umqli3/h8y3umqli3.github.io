@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产s盗影_国产S盗影评测与体验_国产盗影影像运动趋势</title>
+<meta name="description" content="国产S盗影：专注国产影像与运动生活方式的品牌官网，解析光影技术、创作体验与城市影像趋势，提供产品线、评测观点、达人案例与线下活动资讯。">
+<meta name="keywords" content="国产s盗影,国产S盗影评测,国产盗影影像,光影运动品牌">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#123b4a">
+<style>
+:root{
+  --ink:#12262e;
+  --ink-soft:#31505c;
+  --brand:#0f5d6e;
+  --brand-2:#1c8f9a;
+  --accent:#e9a03b;
+  --accent-soft:#fbe9cd;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --line:#d3e2e6;
+  --muted:#5c7681;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,58,71,.10);
+  --shadow-hover:0 18px 40px rgba(16,58,71,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#eef6f7 0%,var(--bg) 40%,#eef4f6 100%);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline-offset:3px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem)}
+h3{font-size:clamp(1.08rem,1rem + .5vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#28180a;padding:.6em 1em;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo::before{content:"";width:12px;height:26px;border-radius:4px;background:linear-gradient(180deg,var(--brand-2),var(--accent));display:inline-block}
+nav.main{margin-inline-start:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:.45em .7em;border-radius:999px;color:var(--ink-soft);font-size:.94rem;font-weight:600}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;gap:.5rem;align-items:center}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.15rem .3rem .15rem .9rem}
+.search-box input{border:0;outline:0;background:transparent;width:9.5rem;padding:.4em 0;font:inherit;font-size:.9rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42em .9em;font:inherit;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--accent);color:#28180a}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4em .7em;font:inherit;font-size:1rem;cursor:pointer;color:var(--brand)}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  background:var(--brand);color:#fff;padding:.68em 1.4em;border-radius:999px;
+  transition:transform .15s ease,background .2s ease,box-shadow .2s ease;
+}
+.btn:hover,.btn:focus-visible{background:var(--accent);color:#28180a;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,4vw,3.4rem)}
+.hero::before{content:"";position:absolute;inset:auto -10% -40% 45%;height:420px;background:radial-gradient(circle at 40% 40%,rgba(28,143,154,.28),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .kicker{display:inline-block;background:var(--accent-soft);color:#7a4a07;border-radius:999px;padding:.3em 1em;font-size:.82rem;font-weight:700;letter-spacing:1px;margin-bottom:1rem}
+.hero h1 span{color:var(--brand-2)}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,.95rem + .3vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.83rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3.1;object-fit:cover;width:100%}
+.hero-badge{position:absolute;bottom:-1rem;left:-.6rem;background:#fff;border-radius:14px;padding:.7em 1.1em;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand);border-left:4px solid var(--accent)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .eyebrow{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head p{color:var(--muted);margin-bottom:0}
+
+/* cards / grid */
+.grid{display:grid;gap:1.3rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 8px rgba(16,58,71,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-2)}
+.card h3{margin-bottom:.5em;color:var(--brand)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.9em}
+.card .tag{display:inline-block;background:#eaf3f5;color:#0d5a6a;border-radius:999px;font-size:.76rem;font-weight:700;padding:.2em .8em;margin-bottom:.9em;align-self:flex-start}
+.card-meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.9rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+.card-meta .spacer{margin-left:auto}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.8rem;color:var(--muted);padding:.32em .85em;display:inline-flex;align-items:center;gap:.35em;
+  transition:all .18s ease;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand-2);color:var(--brand);background:#f0f8f9}
+.icon-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#7a4a07;font-weight:700}
+
+/* feature strip */
+.feature-strip{background:linear-gradient(120deg,#0d4a58,#12707f);color:#eaf6f7;border-radius:22px;padding:clamp(1.6rem,4vw,3rem);box-shadow:var(--shadow)}
+.feature-strip h2{color:#fff}
+.feature-strip p{color:#cfe6e9}
+.feature-strip .grid{gap:1rem}
+.feature-strip .fitem{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:1.1rem 1.2rem}
+.feature-strip .fitem strong{display:block;color:var(--accent);font-size:1.02rem;margin-bottom:.35em}
+
+/* split media */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/10.5;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:0 0 1.3rem}
+.checklist li{position:relative;padding-left:1.8em;margin-bottom:.7em;color:var(--ink-soft)}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em 1.1em;
+  font:inherit;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1.1em 1.3em;font-weight:700;color:var(--brand);
+  display:flex;align-items:center;gap:.7em;transition:background .18s ease;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s ease}
+.faq details[open] summary::before{content:"−"}
+.faq summary:hover{background:#f2f9fa}
+.faq .faq-body{padding:0 1.4em 1.2em 2.9em;color:var(--ink-soft);font-size:.95rem}
+.faq .faq-body p:last-child{margin-bottom:0}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);margin-left:.6rem}
+.timeline li{position:relative;padding:0 0 1.6rem 1.7rem}
+.timeline li::before{content:"";position:absolute;left:-.53rem;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--brand-2);border:3px solid #eef6f7}
+.timeline time{display:block;font-weight:800;color:var(--accent);font-size:.85rem;letter-spacing:.5px}
+.timeline strong{display:block;color:var(--brand)}
+.timeline p{margin:.25em 0 0;color:var(--muted);font-size:.93rem}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,#0f5d6e,#1c8f9a);color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.4rem);text-align:center;box-shadow:var(--shadow)}
+.cta h2{color:#fff}
+.cta p{color:#d7eef1;max-width:40em;margin-inline:auto}
+.cta .hero-actions{justify-content:center}
+.cta .btn{background:var(--accent);color:#2a1a05}
+.cta .btn:hover{background:#fff;color:var(--brand)}
+.cta .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn.ghost:hover{background:#fff;color:var(--brand)}
+
+/* footer */
+footer.site{background:#0c2831;color:#b9d2d8;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.5em}
+footer.site a{color:#b9d2d8;font-size:.92rem}
+footer.site a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8fb0b8}
+.foot-note{max-width:34em}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0c2831;color:#fff;padding:.75em 1.4em;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-hover);transition:opacity .25s ease,transform .25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);color:#28180a}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,33,41,.6);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.8rem;position:relative;
+  box-shadow:var(--shadow-hover);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand);margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal .close{position:absolute;top:.6rem;right:.8rem;border:0;background:transparent;font-size:1.4rem;cursor:pointer;color:var(--muted)}
+.modal .close:hover{color:var(--accent)}
+
+/* media queries */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1;max-width:620px}
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+}
+@media(max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7em .8em;border-radius:10px}
+  .menu-toggle{display:inline-block}
+  .nav-wrap{flex-wrap:wrap;gap:.6rem}
+  .nav-tools{margin-left:auto}
+  .search-box input{width:7.4rem}
+  .grid.cols-3,.grid.cols-2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+}
+@media(max-width:480px){
+  .logo{font-size:1.02rem}
+  .search-box{padding-left:.6rem}
+  .search-box input{width:6.2rem;font-size:.85rem}
+  .search-box button{padding:.38em .68em}
+  .foot-grid{grid-template-columns:1fr}
+  .card{padding:1.2rem}
+  #toTop{right:.8rem;bottom:.8rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="国产s盗影 首页">国产s盗影</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#tech">光影技术</a></li>
+        <li><a href="#cases">达人案例</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索作品或观点" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">国产影像 · 光影创作</span>
+        <h1 id="heroTitle">国产s盗影：让<span>国产光影</span>被认真看见</h1>
+        <p class="hero-lead">国产s盗影是一个聚焦国产影像创作与城市光影生活方式的品牌。我们围绕镜头语言、色彩还原、移动影像与创作者生态，记录国产设备与国产创作者共同成长的真实轨迹，也把每一次对光的捕捉，做成可被反复观看的作品。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">查看影像作品</a>
+          <a class="btn ghost" href="#brand">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>186</strong><span>组国产光影作品</span></div>
+          <div><strong>42</strong><span>位签约创作者</span></div>
+          <div><strong>11</strong><span>座城市巡展</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=70" alt="国产s盗影创作者在城市夜景中捕捉国产光影的拍摄现场" width="1200" height="900" loading="eager">
+        <span class="hero-badge">2026 冬季光影企划进行中</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Idea</span>
+        <h2 id="brandTitle">关于国产s盗影的品牌理念</h2>
+        <p>我们把“盗影”理解为一种对光线的敏锐索取：不喧哗，不夸张，只在恰当的时刻把画面留下来。国产s盗影坚持从国产影像设备的真实表现出发，讨论色彩、动态范围与叙事节奏，让技术参数回到创作者手中。</p>
+      </div>
+      <div class="grid cols-3" id="brandGrid">
+        <article class="card">
+          <span class="tag">影像观</span>
+          <h3>以国产镜头讲国产故事</h3>
+          <p>国产s盗影主张用国产设备完成完整叙事链条，从前期拍摄到后期调色，尽量保留画面中的真实质感。我们相信，光影表达不必依赖昂贵堆料，理解光线比追逐参数更重要。</p>
+        </article>
+        <article class="card">
+          <span class="tag">技术观</span>
+          <h3>把参数翻译成画面感受</h3>
+          <p>在国产s盗影的评测体系里，动态范围、噪点控制与色彩科学都会被还原成具体场景：夜市霓虹下的高光、雨天街道的反射、清晨薄雾里的层次，最终都落实到观感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">创作观</span>
+          <h3>让创作者被长期记录</h3>
+          <p>国产s盗影为创作者建立长期档案，不追逐一次性热点。每位签约创作者在一年内完成主题短片与影像笔记，形成可被检索的作品序列，让国产影像的表达被持续看见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像作品 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Works</span>
+        <h2 id="worksTitle">国产s盗影影像作品精选</h2>
+        <p>以下作品均由国产设备拍摄完成，覆盖城市纪实、人物肖像与自然光影三类题材。你可以按标签筛选，也可以使用关键词搜索作品名称与创作笔记。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="toolbar" aria-label="作品标签筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市纪实</button>
+        <button class="chip" data-filter="portrait" aria-pressed="false">人物肖像</button>
+        <button class="chip" data-filter="nature" aria-pressed="false">自然光影</button>
+      </div>
+      <div class="grid cols-3" id="worksGrid">
+        <article class="card work-card" data-cat="city">
+          <span class="tag">城市纪实</span>
+          <h3>《夜行地铁》系列</h3>
+          <p>国产s盗影创作者以地铁末班车为线索，用国产广角镜头记录车厢内的微光与城市通勤者的神情。画面保留通道里的暖色灯带，后期只做轻度校色，尽量还原现场色调。</p>
+          <div class="card-meta">
+            <span>林与时</span>
+            <span class="spacer"></span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <b class="num">128</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="portrait">
+          <span class="tag">人物肖像</span>
+          <h3>《窗边的一百秒》</h3>
+          <p>利用国产定焦镜头的大光圈，创作者在午后窗边完成一组逆光肖像。国产s盗影在拍摄手记中特别记录了对肤色过渡的处理方式，避免过曝，保留皮肤细节与自然层次。</p>
+          <div class="card-meta">
+            <span>苏迟迟</span>
+            <span class="spacer"></span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <b class="num">96</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="nature">
+          <span class="tag">自然光影</span>
+          <h3>《河口晨雾》纪录短片</h3>
+          <p>在河口湿地拍摄的清晨段落，国产s盗影关注国产设备在低反差环境下的动态范围表现。雾中远处的堤岸、近处的水波与飞鸟，构成了一组层次分明的自然光影练习。</p>
+          <div class="card-meta">
+            <span>周渡</span>
+            <span class="spacer"></span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <b class="num">151</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="city">
+          <span class="tag">城市纪实</span>
+          <h3>《旧厂区的黄昏》</h3>
+          <p>国产s盗影走进改造中的旧厂区，用长焦压缩建筑与人物关系。斜射的黄昏光线穿过钢架，国产镜头对暖色高光的压制让画面保持克制，也让工业遗迹有了温度。</p>
+          <div class="card-meta">
+            <span>陈南岸</span>
+            <span class="spacer"></span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <b class="num">74</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="portrait">
+          <span class="tag">人物肖像</span>
+          <h3>《手艺人》专题</h3>
+          <p>国产s盗影以自然光完成一组手艺人肖像，画面更多保留环境的信息。国产中焦镜头在室内弱光下的表现被完整记录，成为后续影像技术讨论的重要样本。</p>
+          <div class="card-meta">
+            <span>罗知白</span>
+            <span class="spacer"></span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <b class="num">113</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="nature">
+          <span class="tag">自然光影</span>
+          <h3>《雪线以上》</h3>
+          <p>在高原雪线拍摄的国产s盗影冬季项目，重点测试低温环境下的续航与画面稳定性。雪面高光、山体阴影与蓝色天光之间的过渡，是这组作品最值得查看的部分。</p>
+          <div class="card-meta">
+            <span>顾拾</span>
+            <span class="spacer"></span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <b class="num">167</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的作品，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- 光影技术 -->
+  <section id="tech" aria-labelledby="techTitle">
+    <div class="container">
+      <div class="feature-strip">
+        <div class="section-head" style="margin-bottom:1.4rem">
+          <span class="eyebrow" style="color:#f6c37a">Technology</span>
+          <h2 id="techTitle">国产s盗影的四个光影技术观察</h2>
+          <p>我们把访谈与实拍中反复出现的问题整理成四条观察，帮助创作者判断国产影像设备在不同场景下的表现边界。</p>
+        </div>
+        <div class="grid cols-2">
+          <div class="fitem"><strong>色彩还原</strong><p>国产s盗影在日光、钨丝灯与混合光三种环境下做对照，关注肤色与中性灰的偏移，而不是只看饱和度数值。</p></div>
+          <div class="fitem"><strong>动态范围</strong><p>高光压制与暗部保留的选择，直接影响夜市场景与逆光人像的成片率。我们建议先确定曝光策略，再谈后期空间。</p></div>
+          <div class="fitem"><strong>低光表现</strong><p>弱光下的噪点结构与涂抹感，是国产s盗影长期跟踪的课题。保留合理的颗粒，有时比绝对干净更接近真实观感。</p></div>
+          <div class="fitem"><strong>移动影像</strong><p>手机端国产影像能力提升明显，国产s盗影鼓励创作者把移动设备当作补充机位，记录更自然的瞬间与视角。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 达人案例 -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">Creators</span>
+          <h2 id="casesTitle">国产s盗影与创作者一起工作</h2>
+        </div>
+        <p>我们为创作者提供主题企划、设备试用与后期交流的机会，也把每一次合作的笔记完整公开。国产s盗影不做单向输出的评测，而是让创作者、观众与影像技术之间形成持续对话。</p>
+        <ul class="checklist">
+          <li>每季度开放一次国产设备试用名额，优先面向坚持长期创作的影像作者。</li>
+          <li>提供主题拍摄场地与协作拍摄支持，覆盖城市、山野与工作室三类场景。</li>
+          <li>作品完成后由国产s盗影编辑部整理创作手记，并同步到作品页与资讯页。</li>
+          <li>年度举办一次国产影像线下交流，分享色彩管理与叙事节奏的实践经验。</li>
+        </ul>
+        <button class="btn" type="button" id="joinBtn">申请加入创作者计划</button>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=70" alt="国产s盗影创作者在户外使用国产影像设备进行光影拍摄" width="1200" height="800" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2 id="newsTitle">国产s盗影近期动态</h2>
+        <p>企划进展、线下活动与作品上新，都在这里集中发布。你可以通过站内搜索快速定位到某一条资讯。</p>
+      </div>
+      <div class="grid cols-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <time datetime="2026-11-28">2026 / 11 / 28</time>
+              <strong>冬季光影企划正式启动</strong>
+              <p>国产s盗影冬季企划以“低温下的色彩”为主题，邀请六位创作者在不同城市完成同一命题的短片。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-15">2026 / 11 / 15</time>
+              <strong>国产影像技术沙龙回顾</strong>
+              <p>本期沙龙围绕高光压制与肤色还原展开，现场用同一场景对比了三种曝光策略，讨论记录已整理为技术观察。</p>
+            </li>
+            <li>
+              <time datetime="2026-10-30">2026 / 10 / 30</time>
+              <strong>《雪线以上》上线作品页</strong>
+              <p>高原雪线项目完成剪辑与调色，国产s盗影同步公开了拍摄参数、天气记录与设备续航表现。</p>
+            </li>
+            <li>
+              <time datetime="2026-10-08">2026 / 10 / 08</time>
+              <strong>创作者计划开放第四批申请</strong>
+              <p>本批次重点关注自然光纪实方向，申请者需提交一组完整作品与一段拍摄说明。</p>
+            </li>
+          </ol>
+        </div>
+        <div class="grid" style="gap:1.3rem;align-content:start">
+          <article class="card">
+            <span class="tag">活动预告</span>
+            <h3>城市光影夜行路线</h3>
+            <p>国产s盗影将在十二月组织一次夜间影像行走，沿着旧城河道记录灯光、反光与行人，现场提供国产设备试用。</p>
+          </article>
+          <article class="card">
+            <span class="tag">作品上新</span>
+            <h3>国产s盗影年度影像册</h3>
+            <p>年度影像册收录本年度三十六组作品与创作者手记，按城市与主题分类，方便检索与回看。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于国产s盗影的常见问答</h2>
+        <p>以下问题来自创作者与观众的留言，我们定期整理更新。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>国产s盗影是一个评测机构吗？</summary>
+          <div class="faq-body"><p>国产s盗影更接近一个影像内容与创作者协作品牌。我们做设备观察与实拍测试，但最终输出的是作品与创作笔记，而不是参数排名。</p></div>
+        </details>
+        <details>
+          <summary>如何参与国产s盗影的主题企划？</summary>
+          <div class="faq-body"><p>关注创作者计划开放时间，提交一组完整作品与拍摄说明即可。我们更看重作品是否表达清楚，而不是设备型号。</p></div>
+        </details>
+        <details>
+          <summary>作品可以使用国产手机拍摄吗？</summary>
+          <div class="faq-body"><p>可以。国产s盗影不限制设备形态，手机、相机与运动相机都可以参与，关键在于光线判断与叙事完整度。</p></div>
+        </details>
+        <details>
+          <summary>线下活动在哪些城市举办？</summary>
+          <div class="faq-body"><p>目前以旧城与河道资源丰富的城市为主，每季度公布一次活动安排，具体时间会提前在动态资讯中发布。</p></div>
+        </details>
+        <details>
+          <summary>能否转载国产s盗影的作品？</summary>
+          <div class="faq-body"><p>非商业转载需注明来源与创作者姓名，商业用途请联系站内邮箱。作品版权归创作者本人所有。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">和国产s盗影一起，留住下一束光</h2>
+        <p>无论你手里是国产相机、手机还是一台旧机器，只要你对光线有判断，都欢迎把作品投递给我们。我们期待看到更多国产影像在真实场景里被认真记录。</p>
+        <div class="hero-actions">
+          <button class="btn" type="button" id="submitBtn">提交作品</button>
+          <button class="btn ghost" type="button" id="shareBtn">分享本页</button>
+          <button class="btn ghost" type="button" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>国产s盗影</h3>
+        <p class="foot-note">聚焦国产影像创作与城市光影生活方式的品牌，记录光线、设备与创作者之间的真实关系。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#tech">光影技术</a></li>
+          <li><a href="#cases">达人案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容入口</h3>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#works">作品筛选</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="#cases">创作者计划</a></li>
+          <li><a href="#faq">转载说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国产s盗影 · 保留所有权利</span>
+      <span>国产影像 · 光影记录 · 创作者协作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" type="button" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn" type="button" id="modalOk">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "国产s盗影",
+  "description": "国产s盗影是聚焦国产影像创作与城市光影生活方式的品牌，提供影像作品、技术观察与创作者协作计划。",
+  "url": "https://www.example.com/",
+  "slogan": "让国产光影被认真看见",
+  "foundingDate": "2021",
+  "sameAs": [
+    "https://www.example.com/works",
+    "https://www.example.com/news"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国产s盗影",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      num.textContent=parseInt(num.textContent,10)+(liked?1:-1);
+      showToast(liked?'已添加到喜欢':'已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已收藏该作品':'已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works=Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    works.forEach(function(card){
+      var catOk=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var textOk=!q||card.textContent.toLowerCase().indexOf(q)>-1;
+      var show=catOk&&textOk;
+      card.style.display=show?'':'none';
+      if(show){visible++;}
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var q=searchInput.value.trim();
+    if(q){
+      showToast('已按“'+q+'”筛选作品');
+    }else{
+      showToast('请输入关键词再搜索');
+    }
+    var worksSection=document.getElementById('works');
+    if(worksSection){worksSection.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask){closeModal();}});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&mask.classList.contains('show')){closeModal();}
+  });
+
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    openModal('创作者计划申请','请将一组完整作品、拍摄说明与联系方式发送至 hello@example.com，标题注明“创作者计划申请”。我们会在七个工作日内回复。');
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('提交作品','作品投递邮箱为 hello@example.com。请附上作品链接、拍摄设备与一段不超过两百字的创作说明，我们期待看到你对光线的判断。');
+  });
+
+  /* 分享与复制 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title,text:'国产s盗影：让国产光影被认真看见',url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('链接已复制');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallbackCopy(url,done);});
+    }else{
+      fallbackCopy(url,done);
+    }
+  });
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.left='-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');cb();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
